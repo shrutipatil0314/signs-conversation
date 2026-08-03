@@ -1,0 +1,54 @@
+# 🖐️ Sign-to-Speech (Python Project)
+
+A simple Python project that uses **MediaPipe** and **OpenCV** to detect hand gestures and convert them into text (and optionally speech).  
+This is a demo project built in under 1 hour — lightweight, rule-based gesture recognition.
+
+---
+
+## 🚀 Features
+
+- Real-time hand tracking using webcam
+- Detects **7 basic gestures**:
+  - 👋 Hello (all fingers open)
+  - 👍 Yes (thumb up)
+  - ❌ No (fist)
+  - ✌️ Peace (index + middle open)
+  - 🤟 Love (thumb + pinky open)
+  - 👉 Point (index only)
+  - ✋ Stop (palm facing camera)
+- Displays recognized gesture text on screen
+- Optional text-to-speech with `pyttsx3`
+
+---
+
+## 🛠️ Requirements
+
+- Python 3.10 (recommended)
+- Virtual environment (venv)
+- Libraries:
+  ```bash
+  pip install mediapipe==0.10.9 opencv-python pyttsx3
+  sign-to-speech/
+  │
+  ├── hand_detect.py        # Basic hand tracking
+  ├── gesture_to_text.py    # Gesture recognition + text overlay
+  ├── README.md             # Documentation
+  ```
+
+▶️ Usage
+Activate your virtual environment:
+
+powershell
+sign_env\Scripts\activate
+Run the gesture recognition script:
+
+powershell
+python gesture_to_text.py
+Show gestures in front of your webcam — recognized text will appear on screen.
+
+Press q to quit.
+
+---
+
+👉 This README gives you a professional project overview.  
+Do you want me to also draft a **“How to Train Custom Gestures” section** so you can expand beyond rule-based detection later?
